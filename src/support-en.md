@@ -11,7 +11,7 @@ We answer real people, usually **within 48 hours** (business days) — often soo
 On your iPhone, open **Photos → Recently Deleted**, select the photo, and tap **Recover**. Photos normally keeps deleted items for 30 days. Once a photo has been permanently deleted, Cliché has no copy to restore.
 
 **I switched phones. How do I get my purchases back?**
-Install Cliché on your new iPhone and use the same Apple Account for the App Store that you used to make the purchase. In Cliché, open **Settings → Data → Restore purchases**. You can restore Pro without paying again. If you bought the former Basic plan, restoring that purchase unlocks Cliché Pro.
+Install Cliché on your new iPhone and use the same Apple Account for the App Store that you used to make the purchase. In Cliché, open **Settings → Data → Restore my purchases**. You can restore Pro without paying again. If you bought the former Basic plan, restoring that purchase unlocks Cliché Pro.
 
 **I have a promo code.**
 In Cliché, open **Settings → Data → I have a code**, then enter your code in Apple's redemption sheet.

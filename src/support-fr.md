@@ -8,7 +8,7 @@ On répond à de vraies personnes, en général **sous 48 h** (jours ouvrés) �
 ## Les questions qui reviennent
 
 **J'ai supprimé une photo par erreur. Je peux la récupérer ?**
-Sur ton iPhone, ouvre **Photos → Supprimées récemment**, sélectionne la photo et touche **Récupérer**. Photos conserve normalement les éléments supprimés pendant 30 jours. Une fois la photo effacée définitivement, Cliché ne dispose d'aucune copie à restaurer.
+Sur ton iPhone, ouvre **Photos → Autres → Suppressions récentes** (ou **Supprimées récemment** selon ta version d’iOS). Sélectionne la photo et touche **Récupérer**. Photos conserve normalement les éléments supprimés pendant 30 jours. Une fois la photo effacée définitivement, Cliché ne dispose d'aucune copie à restaurer. [Voir les étapes chez Apple](https://support.apple.com/fr-fr/124460).
 
 **J'ai changé de téléphone. Comment récupérer mes achats ?**
 Installe Cliché sur ton nouvel iPhone et utilise le même compte Apple pour l'App Store que lors de l'achat. Dans Cliché, ouvre **Réglages → Données → Restaurer mes achats**. Ton achat Pro peut être restauré sans repayer. Si tu avais acheté l'ancienne offre Basic, la restauration te redonne accès à Cliché Pro.
