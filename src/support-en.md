@@ -8,19 +8,19 @@ We answer real people, usually **within 48 hours** (business days) — often soo
 ## Frequently asked
 
 **I deleted a photo by mistake. Can I get it back?**
-Yes, as long as you're quick. When you delete through Cliché, the photo isn't erased right away: it goes to **"Recently Deleted"** (iOS) or **the trash** in your Photos app (Android), where it stays for **about 30 days**. Open that folder and restore it. After that, your system deletes it for good — and we have no way to find it, since your photos never pass through us.
+On your iPhone, open **Photos → Recently Deleted**, select the photo, and tap **Recover**. Photos normally keeps deleted items for 30 days. Once a photo has been permanently deleted, Cliché has no copy to restore.
 
 **I switched phones. How do I get my purchases back?**
-Your purchases are tied to your Apple or Google account, not to your old device. On the new one: install Cliché, go to **Settings → Data → "Restore purchases"**, and Basic or Pro comes back. (Be sure to use the same Apple/Google account you bought with.)
+Install Cliché on your new iPhone and use the same Apple Account for the App Store that you used to make the purchase. In Cliché, open **Settings → Data → Restore purchases**. You can restore Pro without paying again. If you bought the former Basic plan, restoring that purchase unlocks Cliché Pro.
 
 **I have a promo code.**
-Go to **Settings → Data → "I have a code"**. On iOS, Apple's redemption sheet opens directly. On Android, you're sent to the Play Store to use it.
+In Cliché, open **Settings → Data → I have a code**, then enter your code in Apple's redemption sheet.
 
 **Why is there no subscription?**
-Because we're fed up with them, just like you. Cliché is paid for once and stays yours, for life. No charge that comes back every month, no fake sale, no "3 days free then €9.99/week". It's one of our three commitments, along with "zero tracking" and "zero notifications".
+Sorting photos with a swipe is free and ad-free. **Cliché Pro** adds Smart Scan, video compression, and customization. You can unlock it with a one-time purchase, with no subscription.
 
 **Are my photos sent anywhere?**
-No. Never. Everything — sorting, scanning, compression — happens on your phone. Cliché doesn't even have a server for them to go to. (Details on the [Privacy](/privacy) page.)
+Sorting, scanning, and compression happen on your iPhone. If a photo you want to review is only available in iCloud, tapping **Load photo** asks Photos to fetch its preview. Analysis stays on your iPhone. See the [Privacy](/privacy) page for details.
 
 ## Still got a question?
 

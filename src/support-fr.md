@@ -8,19 +8,19 @@ On répond à de vraies personnes, en général **sous 48 h** (jours ouvrés) �
 ## Les questions qui reviennent
 
 **J'ai supprimé une photo par erreur. Je peux la récupérer ?**
-Oui, tant que tu fais vite. Quand tu supprimes via Cliché, la photo n'est pas effacée tout de suite : elle va dans **« Supprimées récemment »** (iOS) ou dans **la corbeille** de ton app Photos (Android), où elle reste **environ 30 jours**. Ouvre ce dossier et restaure-la. Passé ce délai, c'est ton système qui l'efface définitivement — nous n'avons aucun moyen de la retrouver, puisque tes photos ne passent jamais par nous.
+Sur ton iPhone, ouvre **Photos → Supprimées récemment**, sélectionne la photo et touche **Récupérer**. Photos conserve normalement les éléments supprimés pendant 30 jours. Une fois la photo effacée définitivement, Cliché ne dispose d'aucune copie à restaurer.
 
 **J'ai changé de téléphone. Comment récupérer mes achats ?**
-Tes achats sont liés à ton compte Apple ou Google, pas à ton ancien appareil. Sur le nouveau : installe Cliché, va dans **Réglages → Données → « Restaurer mes achats »**, et Basic ou Pro se réactive. (Pense à utiliser le même compte Apple/Google qu'au moment de l'achat.)
+Installe Cliché sur ton nouvel iPhone et utilise le même compte Apple pour l'App Store que lors de l'achat. Dans Cliché, ouvre **Réglages → Données → Restaurer mes achats**. Ton achat Pro peut être restauré sans repayer. Si tu avais acheté l'ancienne offre Basic, la restauration te redonne accès à Cliché Pro.
 
 **J'ai un code promo.**
-Va dans **Réglages → Données → « J'ai un code »**. Sur iOS, la fenêtre d'échange d'Apple s'ouvre directement. Sur Android, tu es redirigé vers le Play Store pour l'utiliser.
+Dans Cliché, ouvre **Réglages → Données → J'ai un code**, puis saisis ton code dans la fenêtre d'échange d'Apple.
 
 **Pourquoi il n'y a pas d'abonnement ?**
-Parce qu'on en a marre, comme toi. Cliché se paie une fois et reste à toi, à vie. Pas de prélèvement qui revient chaque mois, pas de fausse promo, pas de « 3 jours gratuits puis 9,99 €/semaine ». C'est l'un de nos trois engagements, avec « zéro tracking » et « zéro notification ».
+Le tri des photos par glissement est gratuit et sans publicité. **Cliché Pro** ajoute notamment le Scan intelligent, la compression vidéo et la personnalisation. Tu peux le débloquer avec un achat unique, sans abonnement.
 
 **Est-ce que mes photos sont envoyées quelque part ?**
-Non. Jamais. Tout — le tri, le scan, la compression — se passe sur ton téléphone. Cliché n'a même pas de serveur où elles pourraient aller. (Les détails sont sur la page [Confidentialité](/privacy).)
+Le tri, l'analyse et la compression se font sur ton iPhone. Lorsqu'une photo à examiner est disponible uniquement dans iCloud, **Charger la photo** demande à l'app Photos de récupérer son aperçu. L'analyse reste sur ton iPhone. Pour en savoir plus, consulte la page [Confidentialité](/privacy).
 
 ## Encore une question ?
 
